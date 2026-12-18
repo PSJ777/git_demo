@@ -1,0 +1,40 @@
+GIT COMMANDS - RUN IN POWERSHELL
+================================
+
+1. Go to the project folder:
+
+Set-Location 'C:\Users\PSJ\Desktop\devops\git-demo'
+
+2. Check the working tree status:
+
+git status
+
+3. Show uncommitted differences from the latest commit:
+
+git diff HEAD
+
+4. Show the latest commit's changes:
+
+git show HEAD -- app.py
+
+5. Show commit history in chronological order (oldest first):
+
+git log --reverse --oneline
+
+6. To make a new commit:
+   First edit and save app.py. Then run:
+
+git add app.py
+git commit -m "Describe your change"
+
+7. Check status and history after committing:
+
+git status
+git log --reverse --oneline
+
+8. Optional: push to GitHub.
+   Create an empty GitHub repository first, then replace the URL below
+   with its HTTPS clone URL and run these commands:
+
+git remote add origin https://github.com/PSJ777/repo1.git
+git push -u origin main
