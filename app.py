@@ -1,5 +1,5 @@
 def greeting():
-    return "Hello, Git!"
+    return "Hello, Git history!"
 
 
 if __name__ == "__main__":
